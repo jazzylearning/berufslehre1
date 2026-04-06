@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berufslehren in der Schweiz – Komplette Übersicht</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --ch-red: #D52B1E;
+            --ch-white: #FFFFFF;
+        }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f8fafc; }
+        .ch-header { background: linear-gradient(135deg, #D52B1E 0%, #8B1A12 100%); }
+        .category-card { transition: all 0.3s ease; border-left: 4px solid #D52B1E; }
+        .category-card:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .beruf-row:hover { background-color: #fef2f2; }
+        .badge-efz { background: #059669; color: white; }
+        .badge-eba { background: #D97706; color: white; }
+        .nav-link { transition: all 0.2s; }
+        .nav-link:hover { background: rgba(255,255,255,0.2); border-radius: 8px; }
+        .search-highlight { background-color: #fef08a; }
+        details summary { cursor: pointer; }
+        details summary::-webkit-details-marker { display: none; }
+        details[open] summary .arrow { transform: rotate(90deg); }
+        .arrow { transition: transform 0.2s; display: inline-block; }
+        .sticky-nav { position: sticky; top: 0; z-index: 50; }
+        @media print { .no-print { display: none; } }
+        .tooltip-custom { position: relative; }
+        .tooltip-custom:hover::after {
+            content: attr(data-tip);
+            position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%);
+            background: #1f2937; color: white; padding: 4px 8px; border-radius: 4px;
+            font-size: 0.75rem; white-space: nowrap; z-index: 100;
+        }
+        table { border-collapse: collapse; width: 100%; }
+        th { position: sticky; top: 0; background: #f1f5f9; z-index: 10; }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="ch-header text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+        <div class="text-5xl mb-2">🇨🇭</div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Berufslehren in der Schweiz</h1>
+        <p class="text-xl opacity-90 max-w-3xl mx-auto">Komplette Übersicht aller Lehrberufe – Kategorien, Anforderungen, Schulfächer, Karrieremöglichkeiten & Kompetenzen</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm">
+            <span class="bg-white/20 px-4 py-2 rounded-full">📚 Über 230 Lehrberufe</span>
+            <span class="bg-white/20 px-4 py-2 rounded-full">🎓 EFZ (3–4 Jahre) & EBA (2 Jahre)</span>
+            <span class="bg-white/20 px-4 py-2 rounded-full">🔗 Quellen: gateway.one · berufsberatung.ch · SBFI</span>
+        </div>
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="sticky-nav bg-white shadow-md no-print">
+    <div class="max-w-7xl mx-auto px-4 py-3">
+        <div class="flex flex-wrap items-center gap-2 justify-between">
+            <div class="flex flex-wrap gap-2">
+                <a href="#einfuehrung" class="nav-link px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-red-700">📖 Einführung</a>
+                <a href="#kategorien" class="nav-link px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-red-700">📂 Kategorien</a>
+                <a href="#anforderungen" class="nav-link px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-red-700">📋 Anforderungen</a>
+                <a href="#karriere" class="nav-link px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-red-700">🚀 Karriere</a>
+                <a href="#kompetenzen" class="nav-link px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-red-700">💪 Kompetenzen</a>
+            </div>
+            <div class="relative">
+                <input type="text" id="searchInput" placeholder="🔍 Beruf suchen..." 
+                       class="input input-bordered input-sm w-64" onkeyup="filterBerufe()">
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-4 py-8">
+
+<!-- ============================================================ -->
+<!-- SECTION 1: EINFÜHRUNG -->
+<!-- ============================================================ -->
+<section id="einfuehrung" class="mb-16">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="bg-red-100 text-red-700 rounded-full w-10 h-10 flex items-center justify-center text-lg">1</span>
+        Das Schweizer Berufsbildungssystem
+    </h2>
+    
+    <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-green-50 border border-green-200 rounded-xl p-6">
+            <h3 class="text-xl font-bold text-green-800 mb-3">🎓 EFZ – Eidgenössisches Fähigkeitszeugnis</h3>
+            <ul class="space-y-2 text-green-900">
+                <li>✅ <strong>Dauer:</strong> 3 oder 4 Jahre</li>
+                <li>✅ <strong>Niveau:</strong> Vollwertige berufliche Grundbildung</li>
+                <li>✅ <strong>Zugang zu:</strong> Berufsmaturität, Höhere Fachschulen, Berufsprüfungen</li>
+                <li>✅ <strong>Anzahl:</strong> Ca. 180+ anerkannte Berufe</li>
+                <li>✅ <strong>Struktur:</strong> Betrieb + Berufsfachschule + Überbetriebliche Kurse</li>
+            </ul>
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">
+            <h3 class="text-xl font-bold text-amber-800 mb-3">📜 EBA – Eidgenössisches Berufsattest</h3>
+            <ul class="space-y-2 text-amber-900">
+                <li>✅ <strong>Dauer:</strong> 2 Jahre</li>
+                <li>✅ <strong>Niveau:</strong> Berufliche Grundbildung mit Attest</li>
+                <li>✅ <strong>Zugang zu:</strong> Verkürztes EFZ im gleichen Berufsfeld</li>
+                <li>✅ <strong>Anzahl:</strong> Ca. 60+ anerkannte Berufe</li>
+                <li>✅ <strong>Zielgruppe:</strong> Praxisorientierte Jugendliche</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+        <h3 class="text-lg font-bold text-blue-800 mb-3">🏗️ Das duale Bildungssystem der Schweiz</h3>
+        <div class="grid md:grid-cols-3 gap-4 text-sm">
+            <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                <div class="text-3xl mb-2">🏢</div>
+                <strong>Lehrbetrieb</strong><br>3–4 Tage/Woche<br><span class="text-gray-500">Praktische Ausbildung</span>
+            </div>
+            <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                <div class="text-3xl mb-2">🏫</div>
+                <strong>Berufsfachschule</strong><br>1–2 Tage/Woche<br><span class="text-gray-500">Theoretische Bildung</span>
+            </div>
+            <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                <div class="text-3xl mb-2">🔧</div>
+                <strong>Überbetriebliche Kurse (ÜK)</strong><br>Mehrere Wochen/Jahr<br><span class="text-gray-500">Ergänzende Praxis</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 2: KATEGORIEN -->
+<!-- ============================================================ -->
+<section id="kategorien" class="mb-16">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="bg-red-100 text-red-700 rounded-full w-10 h-10 flex items-center justify-center text-lg">2</span>
+        Berufslehren nach Kategorien
+    </h2>
+
+    <div id="berufsContainer">
+
+    <!-- BAU -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm" open>
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🏗️ Bau & Baugewerbe</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Abdichter/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Abdichtung von Gebäuden gegen Wasser und Feuchtigkeit</td></tr>
+                        <tr class="beruf-row"><td>Abdichtungspraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz bei Abdichtungsarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Betonwerker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von Betonfertigteilen</td></tr>
+                        <tr class="beruf-row"><td>Boden-Parkettleger/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verlegen von Bodenbelägen und Parkett</td></tr>
+                        <tr class="beruf-row"><td>Dachdecker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Eindeckung und Abdichtung von Dächern</td></tr>
+                        <tr class="beruf-row"><td>Dachdeckerpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz bei Dachdeckerarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Fassadenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Montage von Gebäudefassaden</td></tr>
+                        <tr class="beruf-row"><td>Gerüstbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Aufbau und Abbau von Gerüstkonstruktionen</td></tr>
+                        <tr class="beruf-row"><td>Gipser/in-Trockenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verputz-, Stuck- und Trockenbauarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Gleisbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bau und Unterhalt von Gleisanlagen</td></tr>
+                        <tr class="beruf-row"><td>Grundbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Spezialtiefbauarbeiten (Fundamente, Bohrpfähle)</td></tr>
+                        <tr class="beruf-row"><td>Maler/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Anstrich-, Tapezier- und Beschichtungsarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Malerpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz bei Malerarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Maurer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Erstellen von Mauerwerk und Betonkonstruktionen</td></tr>
+                        <tr class="beruf-row"><td>Maurer/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz bei Maurerarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Plattenleger/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verlegen von Wand- und Bodenplatten</td></tr>
+                        <tr class="beruf-row"><td>Steinmetz/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Bearbeitung von Naturstein</td></tr>
+                        <tr class="beruf-row"><td>Strassenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bau und Unterhalt von Strassen und Plätzen</td></tr>
+                        <tr class="beruf-row"><td>Zimmermann/Zimmerin</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Holzbaukonstruktionen erstellen (Dächer, Wände)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- ELEKTROTECHNIK -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>⚡ Elektrotechnik & Energie</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Automatiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Automatisierungssysteme bauen, programmieren, in Betrieb nehmen</td></tr>
+                        <tr class="beruf-row"><td>Automatikmonteur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Montage von automatischen Anlagen und Schaltschränken</td></tr>
+                        <tr class="beruf-row"><td>Elektroinstallateur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Installation und Unterhalt elektrischer Anlagen in Gebäuden</td></tr>
+                        <tr class="beruf-row"><td>Elektroniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Entwicklung und Herstellung elektronischer Schaltungen und Geräte</td></tr>
+                        <tr class="beruf-row"><td>Elektroplaner/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Planung von elektrischen Installationen</td></tr>
+                        <tr class="beruf-row"><td>Gebäudeinformatiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Vernetzung von Gebäudesystemen (Smart Building)</td></tr>
+                        <tr class="beruf-row"><td>Montage-Elektriker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Montage elektrischer Installationen</td></tr>
+                        <tr class="beruf-row"><td>Multimediaelektroniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Installation von Audio-, Video- und Netzwerksystemen</td></tr>
+                        <tr class="beruf-row"><td>Netzelektriker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bau und Unterhalt von Elektrizitätsnetzen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- INFORMATIK & MEDIEN -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>💻 Informatik, ICT & Medien</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Informatiker/in (Applikationsentwicklung)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Softwareentwicklung, Programmierung, Testing</td></tr>
+                        <tr class="beruf-row"><td>Informatiker/in (Plattformentwicklung)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>IT-Infrastruktur, Server, Netzwerke, Cloud</td></tr>
+                        <tr class="beruf-row"><td>ICT-Fachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Installation, Betrieb und Wartung von ICT-Systemen</td></tr>
+                        <tr class="beruf-row"><td>Mediamatiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Multimedia, Design, Marketing, Administration, IT</td></tr>
+                        <tr class="beruf-row"><td>Entwickler/in digitales Business</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Digitale Geschäftsprozesse, Datenanalyse, Projektmanagement</td></tr>
+                        <tr class="beruf-row"><td>Interactive Media Designer</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Design und Entwicklung interaktiver Medienprodukte</td></tr>
+                        <tr class="beruf-row"><td>Polygraf/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Medienproduktion, Layout, Druckvorstufe</td></tr>
+                        <tr class="beruf-row"><td>Medientechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Bedienung von Druckmaschinen und Druckverfahren</td></tr>
+                        <tr class="beruf-row"><td>Printmedienpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz in der Druckproduktion</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- KAUFMÄNNISCH & WIRTSCHAFT -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>💼 Kaufmännisch, Wirtschaft & Verwaltung</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Kaufmann/-frau (div. Branchen)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Administration, Korrespondenz, Rechnungswesen, Kundenbetreuung</td></tr>
+                        <tr class="beruf-row"><td>Kaufmann/-frau</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Grundlegende kaufmännische Tätigkeiten</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Kundendialog</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Kundenberatung telefonisch und digital (Contact Center)</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Information und Dokumentation</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verwaltung von Informationen in Bibliotheken und Archiven</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau öffentlicher Verkehr</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Kundenberatung und Administration im ÖV</td></tr>
+                        <tr class="beruf-row"><td>Hotel-Kommunikationsfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Empfang, Reservation, Gästebetreuung</td></tr>
+                        <tr class="beruf-row"><td>Buchhändler/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verkauf, Beratung und Sortimentsgestaltung (Bücher & Medien)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- GESUNDHEIT & PFLEGE -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🏥 Gesundheit, Pflege & Soziales</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Fachmann/-frau Gesundheit (FaGe)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Pflege und Betreuung von Patienten in Spitälern und Heimen</td></tr>
+                        <tr class="beruf-row"><td>Assistent/in Gesundheit und Soziales (AGS)</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Unterstützung bei Pflege und Betreuung</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Betreuung (FaBe)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Betreuung von Kindern, Betagten oder Behinderten</td></tr>
+                        <tr class="beruf-row"><td>Medizinische/r Praxisassistent/in (MPA)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Assistenz in Arztpraxen, Labor, Röntgen, Empfang</td></tr>
+                        <tr class="beruf-row"><td>Dentalassistent/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Assistenz in Zahnarztpraxen, Hygiene, Röntgen</td></tr>
+                        <tr class="beruf-row"><td>Drogist/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Beratung zu Heilmitteln, Naturheilkunde, Kosmetik</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Apotheke</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Beratung und Verkauf in der Apotheke</td></tr>
+                        <tr class="beruf-row"><td>Augenoptiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Anpassung und Herstellung von Brillen und Kontaktlinsen</td></tr>
+                        <tr class="beruf-row"><td>Hörsystemakustiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Anpassung von Hörgeräten</td></tr>
+                        <tr class="beruf-row"><td>Zahntechniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung von Zahnersatz im Labor</td></tr>
+                        <tr class="beruf-row"><td>Orthopädist/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung orthopädischer Hilfsmittel (Prothesen, Orthesen)</td></tr>
+                        <tr class="beruf-row"><td>Podologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Medizinische Fusspflege</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Bewegungs- und Gesundheitsförderung</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Beratung und Anleitung zu Bewegung und Gesundheit</td></tr>
+                        <tr class="beruf-row"><td>Tiermedizinische/r Praxisassistent/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Assistenz in Tierarztpraxen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- METALL, MASCHINEN, TECHNIK -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>⚙️ Metall, Maschinen & Technik</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Polymechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Fertigung von Präzisionsteilen, CNC-Bearbeitung</td></tr>
+                        <tr class="beruf-row"><td>Produktionsmechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von Werkstücken und Serienprodukten</td></tr>
+                        <tr class="beruf-row"><td>Mechanikpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache mechanische Fertigungsarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Konstrukteur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>3D-CAD-Konstruktion von Bauteilen und Baugruppen</td></tr>
+                        <tr class="beruf-row"><td>Anlagen- und Apparatebauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Bau von Metallkonstruktionen und Apparaten</td></tr>
+                        <tr class="beruf-row"><td>Metallbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung von Metallkonstruktionen (Türen, Geländer)</td></tr>
+                        <tr class="beruf-row"><td>Metallbaukonstrukteur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Planung und Zeichnung von Metallbauteilen</td></tr>
+                        <tr class="beruf-row"><td>Metallbaupraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz im Metallbau</td></tr>
+                        <tr class="beruf-row"><td>Anlagenführer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bedienung und Überwachung von Produktionsanlagen</td></tr>
+                        <tr class="beruf-row"><td>Kunststofftechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Verarbeitung von Kunststoffen (Spritzguss, Extrusion)</td></tr>
+                        <tr class="beruf-row"><td>Mikromechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung feinmechanischer Teile (Uhren, Medizintechnik)</td></tr>
+                        <tr class="beruf-row"><td>Uhrmacher/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Zusammenbau, Reparatur und Regulierung von Uhren</td></tr>
+                        <tr class="beruf-row"><td>Formenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung von Formen für Kunststoff- und Metallteile</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- FAHRZEUGE -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🚗 Fahrzeuge & Mobilität</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Automobil-Mechatroniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Diagnose und Reparatur komplexer Fahrzeugsysteme</td></tr>
+                        <tr class="beruf-row"><td>Automobil-Fachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Wartung und Reparatur von Fahrzeugen</td></tr>
+                        <tr class="beruf-row"><td>Automobil-Assistent/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache Wartungs- und Pflegearbeiten an Fahrzeugen</td></tr>
+                        <tr class="beruf-row"><td>Carrosseriespengler/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Reparatur und Formgebung von Fahrzeugkarosserien</td></tr>
+                        <tr class="beruf-row"><td>Carrosserielackierer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Lackierung von Fahrzeugen</td></tr>
+                        <tr class="beruf-row"><td>Land-/Baumaschinenmechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Wartung und Reparatur von Land- und Baumaschinen</td></tr>
+                        <tr class="beruf-row"><td>Motorradmechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Wartung und Reparatur von Motorrädern</td></tr>
+                        <tr class="beruf-row"><td>Fahrradmechaniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Zusammenbau, Reparatur von Fahrrädern und E-Bikes</td></tr>
+                        <tr class="beruf-row"><td>Seilbahn-Mechatroniker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Wartung und Betrieb von Seilbahnanlagen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- GEBÄUDETECHNIK -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🔧 Gebäudetechnik & Haustechnik</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Heizungsinstallateur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Installation und Wartung von Heizungsanlagen</td></tr>
+                        <tr class="beruf-row"><td>Sanitärinstallateur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Installation von Sanitäranlagen (Bad, Küche, Leitungen)</td></tr>
+                        <tr class="beruf-row"><td>Spengler/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Blechverarbeitung für Dächer und Fassaden</td></tr>
+                        <tr class="beruf-row"><td>Lüftungsanlagenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bau und Montage von Lüftungsanlagen</td></tr>
+                        <tr class="beruf-row"><td>Kältesystem-Monteur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Installation von Kälte- und Klimaanlagen</td></tr>
+                        <tr class="beruf-row"><td>Gebäudetechnikplaner/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Planung von Heizungs-, Lüftungs- oder Sanitäranlagen</td></tr>
+                        <tr class="beruf-row"><td>Solarinstallateur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Installation von Solaranlagen auf Gebäuden</td></tr>
+                        <tr class="beruf-row"><td>Kaminfeger/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Reinigung von Feuerungsanlagen, Brandschutzkontrolle</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Betriebsunterhalt</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Unterhalt und Reinigung von Gebäuden und Anlagen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- HANDWERK & GESTALTUNG -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🎨 Handwerk, Gestaltung & Kunst</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Goldschmied/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung und Reparatur von Schmuckstücken</td></tr>
+                        <tr class="beruf-row"><td>Grafiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Visuelle Kommunikation, Layouts, Logos, Plakate</td></tr>
+                        <tr class="beruf-row"><td>Fotograf/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Professionelle Fotografie und Bildbearbeitung</td></tr>
+                        <tr class="beruf-row"><td>Schreiner/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Herstellung von Möbeln, Türen, Innenausbau</td></tr>
+                        <tr class="beruf-row"><td>Schreinerpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz bei Schreinerarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Holzbildhauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Künstlerische Holzbearbeitung und Skulpturen</td></tr>
+                        <tr class="beruf-row"><td>Geigenbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Bau und Reparatur von Streichinstrumenten</td></tr>
+                        <tr class="beruf-row"><td>Klavierbauer/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Bau, Stimmung und Restauration von Klavieren</td></tr>
+                        <tr class="beruf-row"><td>Keramiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Gestaltung und Herstellung keramischer Produkte</td></tr>
+                        <tr class="beruf-row"><td>Glasmaler/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Gestaltung und Restauration von Glasmalerei</td></tr>
+                        <tr class="beruf-row"><td>Polydesigner/in 3D</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Dreidimensionale Gestaltung (Messestand, Display, Dekoration)</td></tr>
+                        <tr class="beruf-row"><td>Gestalter/in Werbetechnik</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Beschriftungen, Folierungen, Werbeprodukte</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- GASTGEWERBE & NAHRUNG -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🍳 Gastgewerbe, Hotellerie & Nahrung</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Koch/Köchin</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Zubereitung von Gerichten in Restaurants und Hotels</td></tr>
+                        <tr class="beruf-row"><td>Küchenangestellte/r</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz in der Küche, einfache Speisenzubereitung</td></tr>
+                        <tr class="beruf-row"><td>Restaurantfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Service, Gästebetreuung, Getränkekunde</td></tr>
+                        <tr class="beruf-row"><td>Restaurantangestellte/r</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache Servicearbeiten</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Hotellerie-Hauswirtschaft</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Hauswirtschaft in Hotels und Grossbetrieben</td></tr>
+                        <tr class="beruf-row"><td>Systemgastronomiefachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Betrieb von Systemgastronomie-Restaurants</td></tr>
+                        <tr class="beruf-row"><td>Bäcker/in-Konditor/in-Confiseur/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von Brot, Gebäck, Torten, Confiserieprodukte</td></tr>
+                        <tr class="beruf-row"><td>Fleischfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Verarbeitung und Verkauf von Fleischprodukten</td></tr>
+                        <tr class="beruf-row"><td>Milchtechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von Käse, Joghurt und Milchprodukten</td></tr>
+                        <tr class="beruf-row"><td>Lebensmitteltechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Industrielle Lebensmittelproduktion</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- VERKAUF -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🛒 Detailhandel & Verkauf</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Detailhandelsfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Kundenberatung, Warenpräsentation, Bestellwesen</td></tr>
+                        <tr class="beruf-row"><td>Detailhandelsassistent/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache Verkaufs- und Beratungstätigkeiten</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- NATUR & UMWELT -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🌿 Natur, Landwirtschaft & Umwelt</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Landwirt/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Bewirtschaftung eines Landwirtschaftsbetriebs</td></tr>
+                        <tr class="beruf-row"><td>Agrarpraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz in der Landwirtschaft</td></tr>
+                        <tr class="beruf-row"><td>Gärtner/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Garten- und Landschaftsbau, Zierpflanzen, Baumschule</td></tr>
+                        <tr class="beruf-row"><td>Gärtner/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache gärtnerische Arbeiten</td></tr>
+                        <tr class="beruf-row"><td>Forstwart/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Pflege und Bewirtschaftung von Wäldern</td></tr>
+                        <tr class="beruf-row"><td>Florist/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Gestaltung von Blumenarrangements und Sträussen</td></tr>
+                        <tr class="beruf-row"><td>Pferdefachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Pflege, Haltung und Ausbildung von Pferden</td></tr>
+                        <tr class="beruf-row"><td>Tierpfleger/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Pflege und Betreuung von Tieren (Zoo, Tierheim, Labor)</td></tr>
+                        <tr class="beruf-row"><td>Weinfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Weinbau und Weinherstellung</td></tr>
+                        <tr class="beruf-row"><td>Recyclist/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Sortierung und Wiederverwertung von Rohstoffen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- LOGISTIK & VERKEHR -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🚚 Logistik, Verkehr & Transport</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Logistiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Warenannahme, Lagerung, Kommissionierung, Versand</td></tr>
+                        <tr class="beruf-row"><td>Logistiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache Logistikarbeiten</td></tr>
+                        <tr class="beruf-row"><td>Strassentransportfachmann/-frau</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Transport von Gütern auf der Strasse (LKW)</td></tr>
+                        <tr class="beruf-row"><td>Fachmann/-frau Bahntransport</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Transport und Logistik im Bahnverkehr</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- CHEMIE & LABOR -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>🧪 Chemie, Pharma & Labor</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Laborant/in (Biologie / Chemie / Textil)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Durchführung und Auswertung von Laborversuchen</td></tr>
+                        <tr class="beruf-row"><td>Chemie- und Pharmatechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von chemischen und pharmazeutischen Produkten</td></tr>
+                        <tr class="beruf-row"><td>Chemie- und Pharmapraktiker/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Assistenz in der Produktion</td></tr>
+                        <tr class="beruf-row"><td>Physiklaborant/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Physikalische Messungen und Experimente</td></tr>
+                        <tr class="beruf-row"><td>Medizinproduktetechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Aufbereitung und Sterilisation von Medizinprodukten</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- SCHÖNHEIT & TEXTIL -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>💇 Schönheit, Mode & Textilien</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Coiffeur/Coiffeuse</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Haarpflege, Schnitt, Farbe, Styling</td></tr>
+                        <tr class="beruf-row"><td>Coiffeur/Coiffeuse</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Grundlegende Haarpflegearbeiten</td></tr>
+                        <tr class="beruf-row"><td>Kosmetiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Hautpflege, Gesichtsbehandlungen, Make-up</td></tr>
+                        <tr class="beruf-row"><td>Bekleidungsgestalter/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Entwurf und Herstellung von Kleidungsstücken</td></tr>
+                        <tr class="beruf-row"><td>Bekleidungsnäher/in</td><td><span class="badge badge-eba badge-sm">EBA</span></td><td>2 J.</td><td>Einfache Näharbeiten</td></tr>
+                        <tr class="beruf-row"><td>Textiltechnologe/-in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung von Textilien (Weberei, Strickerei)</td></tr>
+                        <tr class="beruf-row"><td>Schuhmacher/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>3 J.</td><td>Herstellung und Reparatur von Schuhen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    <!-- PLANUNG & ZEICHNEN -->
+    <details class="category-card bg-white rounded-xl mb-4 shadow-sm">
+        <summary class="p-5 flex items-center justify-between font-bold text-lg">
+            <span>📐 Planung, Konstruktion & Zeichnen</span>
+            <span class="arrow text-gray-400">▶</span>
+        </summary>
+        <div class="px-5 pb-5">
+            <div class="overflow-x-auto">
+                <table class="table table-sm">
+                    <thead><tr class="bg-gray-50"><th>Beruf</th><th>Typ</th><th>Dauer</th><th>Beschreibung</th></tr></thead>
+                    <tbody>
+                        <tr class="beruf-row"><td>Zeichner/in (div. Fachrichtungen)</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Technische Zeichnungen (Architektur, Ingenieurbau, Raumplanung)</td></tr>
+                        <tr class="beruf-row"><td>Geomatiker/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Vermessung und Geodaten-Verarbeitung</td></tr>
+                        <tr class="beruf-row"><td>Mikrozeichner/in</td><td><span class="badge badge-efz badge-sm">EFZ</span></td><td>4 J.</td><td>Technische Zeichnungen für Mikrotechnik und Uhren</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+
+    </div><!-- end berufsContainer -->
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 3: ANFORDERUNGEN & SCHULFÄCHER -->
+<!-- ============================================================ -->
+<section id="anforderungen" class="mb-16">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="bg-red-100 text-red-700 rounded-full w-10 h-10 flex items-center justify-center text-lg">3</span>
+        Anforderungen & Schulfächer pro Berufslehre
+    </h2>
+
+    <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4 mb-6 text-sm">
+        <strong>💡 Hinweis:</strong> Die Anforderungen variieren je nach Branche. Die meisten Lehrbetriebe setzen den Abschluss der obligatorischen Schulzeit (Sekundarstufe I) voraus. Für EFZ-Berufe wird oft Sek A/B erwartet, für EBA-Berufe genügt meist Sek B/C.
+    </div>
+
+    <div class="overflow-x-auto bg-white rounded-xl shadow-sm">
+        <table class="table table-sm">
+            <thead>
+                <tr class="bg-gray-100">
+                    <th class="w-48">Berufsbereich</th>
+                    <th>Schulische Anforderungen</th>
+                    <th>Wichtige Schulfächer</th>
+                    <th>Persönliche Anforderungen</th>
+                    <th>Eignungstests</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">💻 Informatik & ICT</td>
+                    <td>Sek A, gute bis sehr gute Noten</td>
+                    <td>Mathematik, Englisch, Deutsch, Physik, Logik</td>
+                    <td>Analytisches Denken, Ausdauer, Teamfähigkeit, Problemlösungskompetenz</td>
+                    <td>Multicheck ICT, Eignungstest Informatik</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">💼 Kaufmännisch (KV)</td>
+                    <td>Sek A/B, gute Noten</td>
+                    <td>Deutsch, Französisch/Englisch, Mathematik, Wirtschaft</td>
+                    <td>Organisationstalent, Kommunikation, Zuverlässigkeit, Sorgfalt</td>
+                    <td>Multicheck Kaufmännisch, Basic-Check</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🏥 Gesundheit (FaGe)</td>
+                    <td>Sek A/B, gute Noten</td>
+                    <td>Biologie, Chemie, Deutsch, Mathematik</td>
+                    <td>Empathie, Belastbarkeit, Hygienebewusstsein, Teamfähigkeit</td>
+                    <td>Multicheck Gesundheit/Soziales</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🏗️ Bau & Handwerk</td>
+                    <td>Sek B, mittlere Noten</td>
+                    <td>Mathematik (Geometrie), Werken, Physik, Zeichnen</td>
+                    <td>Körperliche Fitness, Schwindelfreiheit, handwerkliches Geschick</td>
+                    <td>Basic-Check, Stellwerk</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">⚡ Elektrotechnik</td>
+                    <td>Sek A/B, gute Noten in Mathe/Physik</td>
+                    <td>Mathematik, Physik, Deutsch, Englisch, Werken</td>
+                    <td>Technisches Verständnis, exaktes Arbeiten, Farbsehvermögen</td>
+                    <td>Multicheck Technisch, Eignungstest EIT.swiss</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">⚙️ Maschinen & Metall</td>
+                    <td>Sek A/B, gute Noten in Mathe</td>
+                    <td>Mathematik, Physik, Technisches Zeichnen, Werken</td>
+                    <td>Räumliches Vorstellungsvermögen, Präzision, technisches Interesse</td>
+                    <td>Multicheck Technisch, Swissmem-Eignungstest</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🚗 Fahrzeuge</td>
+                    <td>Sek B, gute Noten in Mathe/Physik</td>
+                    <td>Mathematik, Physik, Werken, Deutsch</td>
+                    <td>Technisches Flair, handwerkliches Geschick, selbständiges Arbeiten</td>
+                    <td>Multicheck Technisch</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🍳 Gastgewerbe</td>
+                    <td>Sek B/C, mittlere Noten</td>
+                    <td>Mathematik, Deutsch, Hauswirtschaft, Fremdsprachen</td>
+                    <td>Belastbarkeit, Teamfähigkeit, Kreativität, Hygienebewusstsein</td>
+                    <td>Basic-Check, Eignungstest GastroSuisse</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🛒 Detailhandel</td>
+                    <td>Sek B, mittlere Noten</td>
+                    <td>Deutsch, Mathematik, Fremdsprachen</td>
+                    <td>Kommunikation, freundliches Auftreten, Verkaufstalent</td>
+                    <td>Multicheck Detailhandel</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🎨 Gestaltung & Kunst</td>
+                    <td>Sek A/B, gute Noten</td>
+                    <td>Zeichnen, Gestalten, Deutsch, Mathematik, Kunstgeschichte</td>
+                    <td>Kreativität, Farbsinn, gestalterisches Talent, räumliches Denken</td>
+                    <td>Eignungstest je nach Beruf, Mappe/Portfolio</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🌿 Natur & Landwirtschaft</td>
+                    <td>Sek B, mittlere Noten</td>
+                    <td>Biologie, Mathematik, Deutsch, Chemie</td>
+                    <td>Naturverbundenheit, Wetterfestigkeit, körperliche Fitness</td>
+                    <td>Basic-Check, Eignungstest je nach Beruf</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🧪 Chemie & Labor</td>
+                    <td>Sek A, gute bis sehr gute Noten</td>
+                    <td>Chemie, Biologie, Physik, Mathematik, Englisch</td>
+                    <td>Genauigkeit, Sorgfalt, wissenschaftliches Interesse</td>
+                    <td>Multicheck Technisch/Naturwissenschaften</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🚚 Logistik & Verkehr</td>
+                    <td>Sek B, mittlere Noten</td>
+                    <td>Mathematik, Deutsch, Informatik</td>
+                    <td>Körperliche Fitness, Ordnungssinn, Zuverlässigkeit</td>
+                    <td>Multicheck Logistik</td>
+                </tr>
+                <tr class="beruf-row">
+                    <td class="font-bold">📐 Planung & Zeichnen</td>
+                    <td>Sek A, gute Noten</td>
+                    <td>Mathematik, Geometrie, Zeichnen, Physik, Informatik</td>
+                    <td>Räumliches Vorstellungsvermögen, Genauigkeit, CAD-Affinität</td>
+                    <td>Multicheck Technisch</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl p-5 shadow-sm border-l-4 border-blue-500">
+            <h4 class="font-bold text-blue-800 mb-2">📝 Multicheck®</h4>
+            <p class="text-sm text-gray-600">Standardisierte Eignungsanalyse für verschiedene Berufsfelder. Prüft schulisches Wissen, Logik und berufsspezifische Fähigkeiten.</p>
+            <a href="https://www.gateway.one/de-CH/multicheck-eignungsanalyse.html" target="_blank" class="text-blue-600 text-sm hover:underline">→ gateway.one</a>
+        </div>
+        <div class="bg-white rounded-xl p-5 shadow-sm border-l-4 border-purple-500">
+            <h4 class="font-bold text-purple-800 mb-2">📝 Basic-Check</h4>
+            <p class="text-sm text-gray-600">Allgemeiner Eignungstest für praktische und handwerkliche Berufe. Prüft Deutsch, Mathematik, räumliches Denken und Logik.</p>
+        </div>
+        <div class="bg-white rounded-xl p-5 shadow-sm border-l-4 border-green-500">
+            <h4 class="font-bold text-green-800 mb-2">📝 Stellwerk-Test</h4>
+            <p class="text-sm text-gray-600">Leistungstest in der 8. Klasse in verschiedenen Fächern. Dient als Orientierung für die Berufswahl.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 4: KARRIEREMÖGLICHKEITEN -->
+<!-- ============================================================ -->
+<section id="karriere" class="mb-16">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="bg-red-100 text-red-700 rounded-full w-10 h-10 flex items-center justify-center text-lg">4</span>
+        Karrieremöglichkeiten & Anschlussausbildungen
+    </h2>
+
+    <!-- Bildungswege-Grafik -->
+    <div class="bg-white rounded-xl p-6 shadow-sm mb-8">
+        <h3 class="text-xl font-bold mb-4 text-center">🎯 Bildungswege nach der Lehre – Schweizer System</h3>
+        <div class="flex flex-col items-center gap-2 text-center">
+            <div class="bg-red-700 text-white px-8 py-3 rounded-lg font-bold text-lg w-full max-w-lg">
+                🎓 Universität / ETH (Master, Doktorat)
+            </div>
+            <div class="text-2xl">↑</div>
+            <div class="bg-red-600 text-white px-8 py-3 rounded-lg font-bold w-full max-w-lg">
+                🎓 Fachhochschule FH (Bachelor, Master)
+            </div>
+            <div class="text-2xl flex gap-16">
+                <span>↑</span><span>↑</span>
+            </div>
+            <div class="flex gap-4 w-full max-w-2xl">
+                <div class="bg-red-500 text-white px-4 py-3 rounded-lg font-bold flex-1">
+                    📜 Berufsmaturität (BM)<br><span class="font-normal text-sm">während oder nach der Lehre</span>
+                </div>
+                <div class="bg-orange-500 text-white px-4 py-3 rounded-lg font-bold flex-1">
+                    📜 Höhere Fachschule HF<br><span class="font-normal text-sm">Diplom HF (z.B. Pflege, Technik)</span>
+                </div>
+            </div>
+            <div class="text-2xl flex gap-16">
+                <span>↑</span><span>↑</span><span>↑</span>
+            </div>
+            <div class="flex gap-4 w-full max-w-2xl">
+                <div class="bg-amber-500 text-white px-4 py-3 rounded-lg font-bold flex-1">
+                    🏅 Berufsprüfung BP<br><span class="font-normal text-sm">Eidg. Fachausweis</span>
+                </div>
+                <div class="bg-amber-600 text-white px-4 py-3 rounded-lg font-bold flex-1">
+                    🏅 Höhere Fachprüfung HFP<br><span class="font-normal text-sm">Eidg. Diplom (Meister)</span>
+                </div>
+            </div>
+            <div class="text-2xl">↑</div>
+            <div class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg w-full max-w-lg">
+                ✅ Berufslehre EFZ / EBA
+            </div>
+        </div>
+    </div>
+
+    <!-- Karrieretabelle pro Bereich -->
+    <div class="overflow-x-auto bg-white rounded-xl shadow-sm">
+        <table class="table table-sm">
+            <thead>
+                <tr class="bg-gray-100">
+                    <th>Berufsbereich</th>
+                    <th>Berufsprüfung (BP) – Eidg. Fachausweis</th>
+                    <th>Höhere Fachprüfung (HFP) – Eidg. Diplom</th>
+                    <th>Höhere Fachschule (HF)</th>
+                    <th>Fachhochschule (FH) mit BM</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">💻 Informatik</td>
+                    <td>ICT-Applikationsentwickler/in, ICT System- und Netzwerktechniker/in, Wirtschaftsinformatiker/in</td>
+                    <td>ICT-Manager/in, Informatiker/in (eidg. Diplom)</td>
+                    <td>Dipl. Techniker/in HF Informatik</td>
+                    <td>BSc Informatik, BSc Wirtschaftsinformatik</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">💼 Kaufmännisch</td>
+                    <td>HR-Fachmann/-frau, Marketingfachmann/-frau, Finanzplaner/in, Treuhänder/in, Buchhalter/in</td>
+                    <td>Experte/in Rechnungslegung & Controlling, Marketingleiter/in, HR-Leiter/in</td>
+                    <td>Dipl. Betriebswirtschafter/in HF</td>
+                    <td>BSc Betriebsökonomie, BSc Business Administration</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🏥 Gesundheit</td>
+                    <td>Fachmann/-frau Langzeitpflege und -betreuung, Berater/in für Gesundheitsförderung</td>
+                    <td>Experte/in Intensivpflege, Experte/in Anästhesiepflege</td>
+                    <td>Dipl. Pflegefachmann/-frau HF, Dipl. Rettungssanitäter/in HF</td>
+                    <td>BSc Pflege, BSc Physiotherapie, BSc Ergotherapie</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">⚡ Elektrotechnik</td>
+                    <td>Elektroprojektleiter/in Installation, Elektro-Sicherheitsberater/in, Telematik-Projektleiter/in</td>
+                    <td>Eidg. dipl. Elektroinstallateur/in (Meister), Elektroplanungsexperte/in</td>
+                    <td>Dipl. Techniker/in HF Elektrotechnik</td>
+                    <td>BSc Elektrotechnik, BSc Gebäudetechnik</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">⚙️ Maschinen/Metall</td>
+                    <td>Produktionsfachmann/-frau, Prozessfachmann/-frau, Qualitätsfachmann/-frau</td>
+                    <td>Industriemeister/in, Werkmeister/in</td>
+                    <td>Dipl. Techniker/in HF Maschinenbau, Dipl. Techniker/in HF Systemtechnik</td>
+                    <td>BSc Maschinentechnik, BSc Systemtechnik</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🏗️ Bau</td>
+                    <td>Bauvorarbeiter/in, Baupolier/in, Projektleiter/in Solarmontage</td>
+                    <td>Baumeister/in, Malermeister/in, Zimmermeister/in</td>
+                    <td>Dipl. Techniker/in HF Bauführung, Dipl. Techniker/in HF Holztechnik</td>
+                    <td>BSc Bauingenieurwesen, BSc Architektur</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🚗 Fahrzeuge</td>
+                    <td>Automobil-Werkstattleiter/in, Fahrzeugrestaurator/in</td>
+                    <td>Eidg. dipl. Automobil-Verkaufsberater/in, Automobil-Betriebsleiter/in</td>
+                    <td>Dipl. Techniker/in HF Fahrzeugtechnik</td>
+                    <td>BSc Automobiltechnik, BSc Maschinentechnik</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🍳 Gastgewerbe</td>
+                    <td>Chef de Cuisine, Bereichsleiter/in Restauration, Hotelfachmann/-frau</td>
+                    <td>Küchenchef/in (eidg. Diplom), Leiter/in Gemeinschaftsgastronomie</td>
+                    <td>Dipl. Hôtelier-Restaurateur HF</td>
+                    <td>BSc Hospitality Management, BSc Tourismus</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🛒 Detailhandel</td>
+                    <td>Detailhandelsspezialist/in, Visual Merchandiser/in</td>
+                    <td>Detailhandelsmanager/in</td>
+                    <td>Dipl. Betriebswirtschafter/in HF</td>
+                    <td>BSc Betriebsökonomie</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🎨 Gestaltung</td>
+                    <td>Gestalter/in im Handwerk, Fotofachmann/-frau</td>
+                    <td>Gestaltungsexperte/-in im Handwerk</td>
+                    <td>Dipl. Gestalter/in HF (diverse Fachrichtungen)</td>
+                    <td>BSc Visuelle Kommunikation, BSc Innenarchitektur</td>
+                </tr>
+                <tr class="beruf-row border-b">
+                    <td class="font-bold">🌿 Natur</td>
+                    <td>Landwirtschaftliche/r Berater/in, Baumschulist/in, Florist/in BP</td>
+                    <td>Meisterlandwirt/in, Gärtnermeister/in</td>
+                    <td>Dipl. Agrotechniker/in HF</td>
+                    <td>BSc Agronomie, BSc Umweltingenieurwesen</td>
+                </tr>
+                <tr class="beruf-row">
+                    <td class="font-bold">🧪 Chemie/Labor</td>
+                    <td>Chemie- und Pharmatechniker/in, Qualitätsfachmann/-frau</td>
+                    <td>Naturwissenschaftliche/r Labortechniker/in</td>
+                    <td>Dipl. Techniker/in HF Labortechnik</td>
+                    <td>BSc Chemie, BSc Life Sciences, BSc Biotechnologie</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 5: KOMPETENZEN NACH ABSCHLUSS -->
+<!-- ============================================================ -->
+<section id="kompetenzen" class="mb-16">
+    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="bg-red-100 text-red-700 rounded-full w-10 h-10 flex items-center justify-center text-lg">5</span>
+        Was kann ein Lehrling nach Abschluss? – Kompetenzen pro Beruf
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- Informatiker/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-blue-500">
+            <h4 class="font-bold text-lg mb-3">💻 Informatiker/in EFZ (Applikationsentwicklung)</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Programmieren in mehreren Sprachen (Java, C#, Python, JavaScript)</li>
+                <li>✅ Web- und Mobile-Applikationen entwickeln</li>
+                <li>✅ Datenbanken entwerfen und verwalten (SQL)</li>
+                <li>✅ Software testen und dokumentieren</li>
+                <li>✅ Anforderungen analysieren und Lösungen erarbeiten</li>
+                <li>✅ Versionsverwaltung (Git) und agile Methoden (Scrum)</li>
+                <li>✅ IT-Sicherheit und Datenschutz grundlegend verstehen</li>
+            </ul>
+        </div>
+
+        <!-- Kaufmann/-frau -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-purple-500">
+            <h4 class="font-bold text-lg mb-3">💼 Kaufmann/-frau EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Professionelle Geschäftskorrespondenz (D/F/E)</li>
+                <li>✅ Buchhaltung und Rechnungswesen (Kontierung, Bilanz)</li>
+                <li>✅ Kunden beraten und betreuen (mündlich und schriftlich)</li>
+                <li>✅ Office-Anwendungen sicher beherrschen</li>
+                <li>✅ Administrative Prozesse selbständig organisieren</li>
+                <li>✅ Präsentationen erstellen und halten</li>
+                <li>✅ Grundlagen Wirtschaft, Recht und Gesellschaft</li>
+            </ul>
+        </div>
+
+        <!-- FaGe -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-pink-500">
+            <h4 class="font-bold text-lg mb-3">🏥 Fachmann/-frau Gesundheit EFZ (FaGe)</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Pflege und Betreuung von Patientinnen und Patienten</li>
+                <li>✅ Vitalzeichen messen (Blutdruck, Puls, Temperatur)</li>
+                <li>✅ Medikamente vorbereiten und verabreichen (unter Aufsicht)</li>
+                <li>✅ Wundversorgung und Verbandwechsel durchführen</li>
+                <li>✅ Hygienemassnahmen korrekt anwenden</li>
+                <li>✅ Patientendokumentation führen</li>
+                <li>✅ Notfallsituationen erkennen und Erste Hilfe leisten</li>
+                <li>✅ Empathisch kommunizieren mit Patienten und Angehörigen</li>
+            </ul>
+        </div>
+
+        <!-- Elektroinstallateur/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-yellow-500">
+            <h4 class="font-bold text-lg mb-3">⚡ Elektroinstallateur/in EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Elektrische Installationen nach NIN-Normen ausführen</li>
+                <li>✅ Schaltpläne lesen und erstellen</li>
+                <li>✅ Leitungen verlegen, Verteiler bestücken</li>
+                <li>✅ Starkstrom- und Schwachstromanlagen installieren</li>
+                <li>✅ Sicherheitsprüfungen und Messungen durchführen</li>
+                <li>✅ Smart-Home-Systeme einrichten</li>
+                <li>✅ Störungen suchen und beheben</li>
+            </ul>
+        </div>
+
+        <!-- Polymechaniker/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-gray-500">
+            <h4 class="font-bold text-lg mb-3">⚙️ Polymechaniker/in EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ CNC-Maschinen programmieren und bedienen</li>
+                <li>✅ Präzisionsteile drehen, fräsen, bohren, schleifen</li>
+                <li>✅ Technische Zeichnungen lesen und erstellen (CAD)</li>
+                <li>✅ Werkstücke messen und prüfen (Toleranzen im Mikrometerbereich)</li>
+                <li>✅ Baugruppen montieren und instandhalten</li>
+                <li>✅ Werkstoffe beurteilen (Metall, Kunststoff)</li>
+                <li>✅ Qualitätskontrolle durchführen</li>
+            </ul>
+        </div>
+
+        <!-- Koch/Köchin -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-orange-500">
+            <h4 class="font-bold text-lg mb-3">🍳 Koch/Köchin EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Menüs planen und kalkulieren</li>
+                <li>✅ Verschiedene Gartechniken beherrschen</li>
+                <li>✅ Fleisch, Fisch, Gemüse fachgerecht zubereiten</li>
+                <li>✅ Suppen, Saucen, Desserts herstellen</li>
+                <li>✅ Lebensmittelhygiene (HACCP) einhalten</li>
+                <li>✅ Wareneinkauf und Lagerbewirtschaftung</li>
+                <li>✅ Ernährungslehre und Diätkenntnisse</li>
+                <li>✅ Unter Zeitdruck im Team arbeiten</li>
+            </ul>
+        </div>
+
+        <!-- Automobil-Mechatroniker/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-red-500">
+            <h4 class="font-bold text-lg mb-3">🚗 Automobil-Mechatroniker/in EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Diagnose an modernen Fahrzeugsystemen durchführen</li>
+                <li>✅ Motor-, Getriebe- und Fahrwerksreparaturen ausführen</li>
+                <li>✅ Elektronische Systeme (ABS, ESP, Airbag) prüfen</li>
+                <li>✅ Hybrid- und Elektrofahrzeuge warten (Hochvolt)</li>
+                <li>✅ Abgasmessungen und Servicearbeiten durchführen</li>
+                <li>✅ Fehlerspeicher auslesen und interpretieren</li>
+                <li>✅ Kunden technisch beraten</li>
+            </ul>
+        </div>
+
+        <!-- Schreiner/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-amber-700">
+            <h4 class="font-bold text-lg mb-3">🪵 Schreiner/in EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Möbel und Innenausbauelemente planen und herstellen</li>
+                <li>✅ CNC-gesteuerte Holzbearbeitungsmaschinen bedienen</li>
+                <li>✅ Technische Zeichnungen und CAD-Pläne erstellen</li>
+                <li>✅ Verschiedene Holzarten und Werkstoffe fachgerecht verarbeiten</li>
+                <li>✅ Oberflächen behandeln (Lackieren, Beizen, Ölen)</li>
+                <li>✅ Küchen, Türen, Fenster und Schränke einbauen</li>
+                <li>✅ Aufmass nehmen beim Kunden vor Ort</li>
+            </ul>
+        </div>
+
+        <!-- Logistiker/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-teal-500">
+            <h4 class="font-bold text-lg mb-3">🚚 Logistiker/in EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Waren annehmen, kontrollieren und einlagern</li>
+                <li>✅ Stapler und Flurförderfahrzeuge bedienen</li>
+                <li>✅ Bestellungen kommissionieren und versandfertig machen</li>
+                <li>✅ Lagerverwaltungssysteme (WMS) bedienen</li>
+                <li>✅ Inventuren durchführen</li>
+                <li>✅ Gefahrgutvorschriften einhalten</li>
+                <li>✅ Lieferketten verstehen und optimieren</li>
+            </ul>
+        </div>
+
+        <!-- Detailhandelsfachmann/-frau -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-indigo-500">
+            <h4 class="font-bold text-lg mb-3">🛒 Detailhandelsfachmann/-frau EFZ</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Kunden professionell beraten und bedienen</li>
+                <li>✅ Warenpräsentation und Visual Merchandising</li>
+                <li>✅ Kassensysteme bedienen und Abrechnung erstellen</li>
+                <li>✅ Sortiment bewirtschaften und Bestellungen auslösen</li>
+                <li>✅ Marketingaktionen umsetzen</li>
+                <li>✅ Reklamationen bearbeiten</li>
+                <li>✅ Branchenspezifisches Fachwissen (je nach Schwerpunkt)</li>
+            </ul>
+        </div>
+
+        <!-- Gärtner/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-green-600">
+            <h4 class="font-bold text-lg mb-3">🌿 Gärtner/in EFZ (Garten- und Landschaftsbau)</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Gärten planen und anlegen</li>
+                <li>✅ Pflanzenkenntnisse (über 200 Arten erkennen und pflegen)</li>
+                <li>✅ Pflasterarbeiten und Natursteinmauern erstellen</li>
+                <li>✅ Bewässerungssysteme installieren</li>
+                <li>✅ Bäume und Sträucher fachgerecht schneiden</li>
+                <li>✅ Maschinen bedienen (Bagger, Motorsäge, etc.)</li>
+                <li>✅ Umweltschutz- und Nachhaltigkeitsprinzipien anwenden</li>
+            </ul>
+        </div>
+
+        <!-- Laborant/in -->
+        <div class="bg-white rounded-xl p-6 shadow-sm border-l-4 border-cyan-500">
+            <h4 class="font-bold text-lg mb-3">🧪 Laborant/in EFZ (Chemie)</h4>
+            <ul class="space-y-1 text-sm">
+                <li>✅ Chemische Analysen und Synthesen selbständig durchführen</li>
+                <li>✅ Laborgeräte und Instrumente korrekt bedienen</li>
+                <li>✅ Ergebnisse dokumentieren und auswerten</li>
+                <li>✅ Sicherheitsvorschriften (Gefahrstoffe) einhalten</li>
+                <li>✅ Qualitätskontrollen durchführen</li>
+                <li>✅ Wissenschaftliche Protokolle und Berichte verfassen</li>
+                <li>✅ Grundkenntnisse in organischer und anorganischer Chemie</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- QUELLEN & FOOTER -->
+<!-- ============================================================ -->
+<section class="bg-gray-100 rounded-xl p-6 mb-8">
+    <h3 class="text-lg font-bold mb-3">📚 Quellen & weiterführende Links</h3>
+    <div class="grid md:grid-cols-3 gap-4 text-sm">
+        <div>
+            <strong>gateway.one</strong><br>
+            <a href="https://www.gateway.one/de-CH/" target="_blank" class="text-blue-600 hover:underline">→ Lehrstellenportal & Berufswahlanalyse</a><br>
+            <a href="https://www.gateway.one/de-CH/berufswahl/berufe-von-a-z.html" target="_blank" class="text-blue-600 hover:underline">→ Berufe von A-Z</a>
+        </div>
+        <div>
+            <strong>berufsberatung.ch</strong><br>
+            <a href="https://www.berufsberatung.ch/dyn/show/1922" target="_blank" class="text-blue-600 hover:underline">→ EFZ-Berufe</a><br>
+            <a href="https://www.berufsberatung.ch/dyn/show/2035" target="_blank" class="text-blue-600 hover:underline">→ EBA-Berufe</a><br>
+            <a href="https://www.berufsberatung.ch/dyn/show/8327" target="_blank" class="text-blue-600 hover:underline">→ Lehre – und dann?</a>
+        </div>
+        <div>
+            <strong>SBFI</strong><br>
+            <a href="https://www.sbfi.admin.ch/de/berufsverzeichnis" target="_blank" class="text-blue-600 hover:underline">→ Offizielles Berufsverzeichnis</a><br>
+            <a href="https://www.becc.admin.ch/becc/public/bvz/" target="_blank" class="text-blue-600 hover:underline">→ BVZ-Datenbank</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="bg-gray-900 text-white py-6 text-center text-sm">
+    <p>🇨🇭 Berufslehren in der Schweiz – Übersicht | Erstellt basierend auf Daten von gateway.one, berufsberatung.ch & SBFI</p>
+    <p class="text-gray-400 mt-1">Für die aktuellsten Informationen besuchen Sie die offiziellen Quellen.</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function filterBerufe() {
+    const input = document.getElementById('searchInput').value.toLowerCase();
+    const rows = document.querySelectorAll('.beruf-row');
+    const categories = document.querySelectorAll('#berufsContainer details');
+    
+    if (input.length === 0) {
+        rows.forEach(row => row.style.display = '');
+        categories.forEach(cat => cat.style.display = '');
+        return;
+    }
+
+    categories.forEach(category => {
+        let hasVisible = false;
+        const catRows = category.querySelectorAll('.beruf-row');
+        catRows.forEach(row => {
+            const text = row.textContent.toLowerCase();
+            if (text.includes(input)) {
+                row.style.display = '';
+                hasVisible = true;
+            } else {
+                row.style.display = 'none';
+            }
+        });
+        if (hasVisible) {
+            category.style.display = '';
+            category.open = true;
+        } else {
+            category.style.display = 'none';
+        }
+    });
+}
+
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+</script>
+
+</body>
+</html>
